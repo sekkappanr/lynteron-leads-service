@@ -9,7 +9,6 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from lynteronlib.events import DomainEvent, EventPublisher
 
-from ..config import settings
 from ..models import Lead
 from ..schemas import LeadCreateRequest
 
